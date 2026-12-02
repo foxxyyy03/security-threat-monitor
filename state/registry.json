@@ -2119,5 +2119,46 @@
       "last_error": null,
       "attempts": 0
     }
+  },
+  "01eee74796beb9b1e9ddc5c7c978bb5ad5851db56038e4d684cbc17a3385a90f": {
+    "source": "Unit42",
+    "source_type": "research",
+    "title": "Pushing the Boundaries of PPL: EDR Tampering via PPLhost",
+    "url": "https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/",
+    "published": "2026-12-01T23:00:43",
+    "categories": [
+      "Threat Research",
+      "High Profile Threats"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-02T08:59:02.536059+00:00",
+    "status": "published",
+    "telegram": {
+      "published": true,
+      "message_id": 127,
+      "published_at": "2026-12-02T08:59:03.302535+00:00",
+      "last_error": null,
+      "attempts": 0
+    }
+  },
+  "957fb0a5273cc0d82deff78fb45af0366132041cd48ca56ed51158707d4774e5": {
+    "source": "Tenable",
+    "source_type": "research",
+    "title": "Anthropic's lattice cryptography papers: Frequently asked questions about what they mean for post-quantum security",
+    "url": "https://www.tenable.com/blog/anthropics-lattice-cryptography-papers-what-they-mean-for-post-quantum-security",
+    "published": null,
+    "categories": [
+      "Cyber Exposure Alerts"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-02T08:59:06.953506+00:00",
+    "status": "published",
+    "telegram": {
+      "published": true,
+      "message_id": 128,
+      "published_at": "2026-12-02T08:59:07.362612+00:00",
+      "last_error": null,
+      "attempts": 0
+    }
   }
 }
