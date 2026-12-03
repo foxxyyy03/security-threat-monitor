@@ -2160,5 +2160,26 @@
       "last_error": null,
       "attempts": 0
     }
+  },
+  "af042f9fc227e8f3fbac343c5c91853884f4bd32da77b1dab5399c39d0ef79ab": {
+    "source": "Unit42",
+    "source_type": "research",
+    "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
+    "url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
+    "published": "2026-12-02T15:00:42",
+    "categories": [
+      "Threat Research",
+      "High Profile Threats"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-03T11:31:00.260931+00:00",
+    "status": "published",
+    "telegram": {
+      "published": true,
+      "message_id": 129,
+      "published_at": "2026-12-03T11:31:00.729231+00:00",
+      "last_error": null,
+      "attempts": 0
+    }
   }
 }
