@@ -2181,5 +2181,26 @@
       "last_error": null,
       "attempts": 0
     }
+  },
+  "ce76d9cadc6a12fc93e9b3ca94eecd4da812cda674d12c555f7f8db4a2861c4c": {
+    "source": "Unit42",
+    "source_type": "research",
+    "title": "The Risk of Consumer-to-Corporate Re-Sent Emails",
+    "url": "https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/",
+    "published": "2026-12-03T23:00:13",
+    "categories": [
+      "Threat Research",
+      "High Profile Threats"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-04T07:53:38.809829+00:00",
+    "status": "published",
+    "telegram": {
+      "published": true,
+      "message_id": 130,
+      "published_at": "2026-12-04T07:53:39.389724+00:00",
+      "last_error": null,
+      "attempts": 0
+    }
   }
 }
