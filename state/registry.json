@@ -2222,5 +2222,25 @@
       "last_error": null,
       "attempts": 0
     }
+  },
+  "b6fb755ca68f9bc87f6fd2aa0e02b7ef58727d7aa86ef6e86666ab4bfd1829f5": {
+    "source": "Tenable",
+    "source_type": "research",
+    "title": "CVE-2026-142748 (NemesIIS): Frequently Asked Questions About Remote Code Execution in Microsoft IIS and ASP.NET Framework",
+    "url": "https://www.tenable.com/blog/cve-2026-142748-nemesiis-faq-remote-code-execution-in-microsoft-iis-asp-net-framework",
+    "published": null,
+    "categories": [
+      "Cyber Exposure Alerts"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T16:36:37.677812+00:00",
+    "status": "published",
+    "telegram": {
+      "published": true,
+      "message_id": 132,
+      "published_at": "2026-12-09T16:36:38.268183+00:00",
+      "last_error": null,
+      "attempts": 0
+    }
   }
 }
