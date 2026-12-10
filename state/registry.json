@@ -2242,5 +2242,26 @@
       "last_error": null,
       "attempts": 0
     }
+  },
+  "2e140b33a2178cb58e5c749024fc89df1892f915926ac747e3b06f974e27e9b4": {
+    "source": "Unit42",
+    "source_type": "research",
+    "title": "NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited",
+    "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
+    "published": "2026-12-09T22:30:29",
+    "categories": [
+      "Threat Research",
+      "High Profile Threats"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-10T06:50:40.489286+00:00",
+    "status": "published",
+    "telegram": {
+      "published": true,
+      "message_id": 133,
+      "published_at": "2026-12-10T06:50:40.846145+00:00",
+      "last_error": null,
+      "attempts": 0
+    }
   }
 }
