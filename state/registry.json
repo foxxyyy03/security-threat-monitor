@@ -2263,5 +2263,25 @@
       "last_error": null,
       "attempts": 0
     }
+  },
+  "e77a43cbc9d03b8cc2efa0092d2147e7c7db0d5fcbb3dd04008afdb4a65aaced": {
+    "source": "Tenable",
+    "source_type": "research",
+    "title": "CVE-2026-105519: Frequently asked questions about Microsoft IIS zero-day vulnerability patched out of band",
+    "url": "https://www.tenable.com/blog/cve-2026-105519-frequently-asked-questions-about-microsoft-iis-zero-day-vulnerability-patched",
+    "published": null,
+    "categories": [
+      "Cyber Exposure Alerts"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-11T14:59:49.465314+00:00",
+    "status": "published",
+    "telegram": {
+      "published": true,
+      "message_id": 134,
+      "published_at": "2026-12-11T14:59:49.958430+00:00",
+      "last_error": null,
+      "attempts": 0
+    }
   }
 }
