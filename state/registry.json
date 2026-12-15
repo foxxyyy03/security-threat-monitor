@@ -2283,5 +2283,26 @@
       "last_error": null,
       "attempts": 0
     }
+  },
+  "c5edd0aacf710741c89a9bdd40c86e3587283c9dc0a444e84ca53c30b602698b": {
+    "source": "Unit42",
+    "source_type": "research",
+    "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
+    "url": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
+    "published": "2026-12-15T15:00:08",
+    "categories": [
+      "Threat Research",
+      "High Profile Threats"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-15T16:46:38.691233+00:00",
+    "status": "published",
+    "telegram": {
+      "published": true,
+      "message_id": 135,
+      "published_at": "2026-12-15T16:46:39.832345+00:00",
+      "last_error": null,
+      "attempts": 0
+    }
   }
 }
