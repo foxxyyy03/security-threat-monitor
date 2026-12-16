@@ -2304,5 +2304,25 @@
       "last_error": null,
       "attempts": 0
     }
+  },
+  "d5ed770fcce4b39d37347baddd5c458ed3db0615f3a275e3924bd60da3e1d378": {
+    "source": "Tenable",
+    "source_type": "research",
+    "title": "Oracle December 2026 Critical Security Patch Update Addresses 281 CVEs",
+    "url": "https://www.tenable.com/blog/oracle-december-2026-critical-security-patch-update-addresses-281-cves",
+    "published": null,
+    "categories": [
+      "Cyber Exposure Alerts"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-16T08:02:52.449087+00:00",
+    "status": "published",
+    "telegram": {
+      "published": true,
+      "message_id": 136,
+      "published_at": "2026-12-16T08:02:53.081485+00:00",
+      "last_error": null,
+      "attempts": 0
+    }
   }
 }
