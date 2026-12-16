@@ -2324,5 +2324,25 @@
       "last_error": null,
       "attempts": 0
     }
+  },
+  "876b24b51b1c9569382599d6aaf3e3a27f2eb49b7c382fd59bcfcba0f65c71a4": {
+    "source": "Tenable",
+    "source_type": "research",
+    "title": "Oracle24Shell (CVE-2026-127507): Frequently asked questions about remote code execution vulnerability in Oracle Database",
+    "url": "https://www.tenable.com/blog/oracle24shell-cve-2026-127507-frequently-asked-questions-about-remote-code-execution",
+    "published": null,
+    "categories": [
+      "Cyber Exposure Alerts"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-16T18:55:30.594617+00:00",
+    "status": "published",
+    "telegram": {
+      "published": true,
+      "message_id": 137,
+      "published_at": "2026-12-16T18:55:31.106444+00:00",
+      "last_error": null,
+      "attempts": 0
+    }
   }
 }
