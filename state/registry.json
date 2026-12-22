@@ -2385,5 +2385,25 @@
       "last_error": null,
       "attempts": 0
     }
+  },
+  "daf3aff9b7279b88d74bb6a7ed35f3f905d5d133b2fdff0ceddf4c26c4d5f77e": {
+    "source": "Sekoia",
+    "source_type": "research",
+    "title": "Humans in the loop, agents on the wire: State of AI in cyber operations",
+    "url": "https://www.sekoia.com/blog/humans-in-the-loop-agents-on-the-wire-state-of-ai-in-cyber-operations",
+    "published": "2026-12-22T00:00:00",
+    "categories": [
+      "Threat Research & Intelligence"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-22T11:32:06.851314+00:00",
+    "status": "published",
+    "telegram": {
+      "published": true,
+      "message_id": 140,
+      "published_at": "2026-12-22T11:32:07.231903+00:00",
+      "last_error": null,
+      "attempts": 0
+    }
   }
 }
