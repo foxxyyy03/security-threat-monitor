@@ -2425,5 +2425,25 @@
       "last_error": null,
       "attempts": 0
     }
+  },
+  "28000bb24bd4c2be3b4b05ab3010bcf729db0f7e40b4528c37ea6b6cbb6f16f8": {
+    "source": "Tenable",
+    "source_type": "research",
+    "title": "CVE-2026-159651: Frequently asked questions about the anacron supply chain backdoor",
+    "url": "https://www.tenable.com/blog/cve-2026-159651-frequently-asked-questions-about-the-anacron-supply-chain-backdoor",
+    "published": null,
+    "categories": [
+      "Cyber Exposure Alerts"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-25T16:34:00.134370+00:00",
+    "status": "published",
+    "telegram": {
+      "published": true,
+      "message_id": 142,
+      "published_at": "2026-12-25T16:34:00.596009+00:00",
+      "last_error": null,
+      "attempts": 0
+    }
   }
 }
