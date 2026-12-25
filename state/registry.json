@@ -2405,5 +2405,25 @@
       "last_error": null,
       "attempts": 0
     }
+  },
+  "0a0e4421a00fddc44fb8a2c49b7f44b898abd8eac13a9e2accd2b43efc57c1b0": {
+    "source": "Tenable",
+    "source_type": "research",
+    "title": "Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities",
+    "url": "https://www.tenable.com/blog/frequently-asked-questions-about-papercut-ngmf-zero-day-vulnerabilities",
+    "published": null,
+    "categories": [
+      "Cyber Exposure Alerts"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-25T08:58:47.080516+00:00",
+    "status": "published",
+    "telegram": {
+      "published": true,
+      "message_id": 141,
+      "published_at": "2026-12-25T08:58:47.760755+00:00",
+      "last_error": null,
+      "attempts": 0
+    }
   }
 }
