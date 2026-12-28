@@ -2445,5 +2445,26 @@
       "last_error": null,
       "attempts": 0
     }
+  },
+  "d3fdbe319e3531a49142da6d1271a68a87a890a9bc11f8d1aee5ef0450a3c115": {
+    "source": "Unit42",
+    "source_type": "research",
+    "title": "Abuse With RMMs: The Needle in a Haystack",
+    "url": "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/",
+    "published": "2026-12-28T15:00:14",
+    "categories": [
+      "Threat Research",
+      "High Profile Threats"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-28T17:45:06.373400+00:00",
+    "status": "published",
+    "telegram": {
+      "published": true,
+      "message_id": 143,
+      "published_at": "2026-12-28T17:45:06.831613+00:00",
+      "last_error": null,
+      "attempts": 0
+    }
   }
 }
