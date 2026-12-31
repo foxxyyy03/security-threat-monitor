@@ -2486,5 +2486,25 @@
       "last_error": null,
       "attempts": 0
     }
+  },
+  "80a4534e9dc704558741c5b216fb2c18acd87774ad058f4dc7120abbeb7a69e4": {
+    "source": "Unit42",
+    "source_type": "research",
+    "title": "Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns",
+    "url": "https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/",
+    "published": "2026-12-31T15:00:31",
+    "categories": [
+      "Threat Research"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-31T18:42:18.024970+00:00",
+    "status": "published",
+    "telegram": {
+      "published": true,
+      "message_id": 145,
+      "published_at": "2026-12-31T18:42:18.471322+00:00",
+      "last_error": null,
+      "attempts": 0
+    }
   }
 }
